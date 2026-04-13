@@ -1,0 +1,18 @@
+body{
+    font-size: 20px;
+    background-color: blue;
+}
+
+@media (min-width:481px){
+    body{
+        font-size: 24px;
+        background-color: green;
+    }
+}
+
+@media (min-width:768px){
+    body{
+        font-size: 70px;
+        background-color: red;
+    }
+}
